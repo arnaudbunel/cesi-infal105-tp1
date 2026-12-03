@@ -1,4 +1,4 @@
-# TaskFlow — projet pédagogique INFAL105 / TP0
+# TaskFlow — projet pédagogique INFAL105 / TP1
 
 Projet fourni : backend Node.js/TypeScript + PostgreSQL, sans frontend requis.
 
@@ -6,7 +6,7 @@ Projet fourni : backend Node.js/TypeScript + PostgreSQL, sans frontend requis.
 - Docker Engine + plugin Docker Compose v2 ou Docker Desktop.
 - Vérifier : `docker --version` et `docker compose version`.
 - Copier `.env.example` en `.env`. Le mot de passe est réservé au TP local.
-- Compléter `compose.yaml` selon le document Étudiants.
+- Compléter `compose.yaml` selon le document TP1.
 
 ## Endpoints utiles
 - `GET /health` : vérification API + base de données.
